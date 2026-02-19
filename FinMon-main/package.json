@@ -1,0 +1,36 @@
+{
+  "name": "finmon-backend",
+  "version": "1.0.0",
+  "description": "Financial monitoring backend with Plaid integration",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "axios": "^1.13.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.5.0",
+    "natural": "^6.12.0",
+    "nodemailer": "^7.0.10",
+    "plaid": "^11.0.0",
+    "winston": "^3.18.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "fintech",
+    "plaid",
+    "banking",
+    "transactions"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
